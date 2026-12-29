@@ -1,5 +1,11 @@
 # Jen’s Photography Field Guide
 
+[**Open the photography guide**](https://louisleh.github.io/jen-photography-field-guide/) · [Start lesson 1](https://louisleh.github.io/jen-photography-field-guide/#lesson-1) · [Field tools](https://louisleh.github.io/jen-photography-field-guide/#tools) · [Photo credits](#photograph-rights-and-full-manifest)
+
+Try one portrait by a window. Change the direction of the light and compare the shadows. You can do the first session with a still object.
+
+The guide stores progress in this browser. Use **Export progress** before moving between the hosted guide and a downloaded copy. For offline use, save the repository’s single `index.html` file and open it in a browser.
+
 A complete 16-session course for the Fujifilm X-T5, XF16–50mm F2.8–4.8 R LM WR, and Godox TT350F. Start with a window-light portrait, then learn light, composition, focus, movement, travel, low light, flash, color, editing and a small final collection.
 
 ## Open and use
